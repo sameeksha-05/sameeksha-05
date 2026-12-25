@@ -157,7 +157,7 @@ An early project that strengthened my fundamentals in functions, conditionals, a
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-YOUR_HANDLE-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Sameeksha_05/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-👻-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Sameeksha_05/)
 
 </div>
 
